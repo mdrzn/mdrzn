@@ -1,7 +1,7 @@
 <img src="assets/federico.svg" width="100%" alt="Federico (@mdrzn) · Desktop tools and web projects">
 
 <p>I'm Federico, a solo developer, marketer and teacher based in Italy. I build desktop tools for AI agents, track fuel prices across Italy and write about AI over breakfast.</p>
-<p><a href="https://linkedin.com/in/mdrzn">LinkedIn</a> · <a href="https://news.ycombinator.com/user?id=mdrzn">Hacker News</a> · <a href="#tools-for-ai-agents">Computer Use MCP ↓</a></p>
+<p align="center"><a href="https://linkedin.com/in/mdrzn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a> <a href="https://news.ycombinator.com/user?id=mdrzn"><img src="https://img.shields.io/badge/Hacker_News-FF6600?style=for-the-badge&logo=ycombinator&logoColor=white" alt="Hacker News" height="28"></a></p>
 
 <h2>Made for Italy</h2>
 <table>
