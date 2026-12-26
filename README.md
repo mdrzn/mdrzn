@@ -9,9 +9,17 @@
 <td width="50%" valign="top"><a href="https://prezziallapompa.it"><img src="assets/prezzi-alla-pompa.webp" width="100%" alt="Prezzi alla Pompa"></a><p><strong><a href="https://prezziallapompa.it">Prezzi alla Pompa ↗</a></strong></p>Compare Italian fuel prices and explore daily trends using official MIMIT data.</td>
 <td width="50%" valign="top"><a href="https://buongiornoai.it"><img src="assets/buongiornoai.webp" width="100%" alt="BuongiornoAI"></a><p><strong><a href="https://buongiornoai.it">BuongiornoAI ↗</a></strong></p>Three mornings a week, I explain what changed in AI and share one example to try over breakfast.</td>
 </tr>
+</table>
+
+<h2>Tools for small businesses</h2>
+<table>
 <tr>
-<td width="50%" align="center" valign="middle"><a href="https://puntaqui.it"><img src="assets/puntaqui.webp" width="100%" alt="PuntaQui showing a QR code for the lunch menu"></a></td>
-<td width="50%" valign="middle"><strong><a href="https://puntaqui.it">PuntaQui ↗</a></strong><p>Print one QR code for the table. It opens the breakfast menu in the morning and the dinner menu at night.</p><p><a href="https://puntaqui.it/generatore-qr-code-gratis">Create a QR code</a> · <a href="https://puntaqui.it/esempio/ristorante/pranzo">Try the demo</a> · <a href="https://github.com/mdrzn/puntaqui">Source</a></p></td>
+<td width="50%" align="center" valign="middle"><a href="https://puntaqui.it"><img src="https://raw.githubusercontent.com/mdrzn/puntaqui/main/docs/ristorante.webp" width="100%" alt="One printed QR code opens different menus throughout the day"></a></td>
+<td width="50%" valign="middle"><strong><a href="https://puntaqui.it">PuntaQui ↗</a></strong><p>Print one QR code for the table. It opens the breakfast menu in the morning and the dinner menu at night.</p><p><a href="https://puntaqui.it/esempio/ristorante/pranzo">Try the demo</a> · <a href="https://github.com/mdrzn/puntaqui">Source</a></p></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle"><a href="https://sfornapost.it"><img src="assets/sfornapost-demo.webp" width="100%" alt="SfornaPost examples for restaurants, a hotel and a bakery"></a></td>
+<td width="50%" valign="middle"><strong><a href="https://sfornapost.it">SfornaPost ↗</a></strong><p>Turn a weekend offer into an Instagram story and a Facebook post using your own photos and logo. The app is free. Generation uses your OpenRouter credits.</p><p><a href="https://sfornapost.it/come-funziona">See the Casa Brina demo</a></p></td>
 </tr>
 </table>
 
